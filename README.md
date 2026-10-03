@@ -90,11 +90,11 @@
 
 <div align="center">
   <p>Check out my clicks on these platforms</p>
-  <a href="https://www.pexels.com/@ninjahitman/" target="_blank">
+  <a href="https://www.pexels.com/@mrcoolhitman/" target="_blank">
     <img src="https://img.shields.io/badge/Pexels-05A081?style=for-the-badge&logo=pexels&logoColor=white" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://unsplash.com/@ninjahitman" target="_blank">
+  <a href="https://unsplash.com/@mrcoolhitman" target="_blank">
     <img src="https://img.shields.io/badge/Unsplash-000000?style=for-the-badge&logo=unsplash&logoColor=white" />
   </a>
 </div>
