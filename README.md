@@ -3,8 +3,8 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=200&section=header&text=Satyam%20Kumar&fontSize=70&animation=fadeIn&fontAlignY=35&desc=Code.%20Capture.%20Secure.&descAlignY=55&descSize=20&fontColor=ffffff" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=20C20E&center=true&vCenter=true&width=435&lines=DevOps+Engineer; Security+Engineer; DevSecOps+Engineer;Cloud+Security+Engineer;Infrastructure+Engineer;Candid+Photographer" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=20C20E&center=true&vCenter=true&width=435&lines=DevOps+Engineer;Security+Engineer;DevSecOps+Engineer;Cloud+Security+Engineer;Infrastructure+Engineer;Candid+Photographer" alt="Typing SVG" />
+</a>
 
   <p>
     <i>"I capture the world in frames by day, and <b>secure</b> its digital infrastructure by night —<br>bridging the gap between development, operations, and security."</i>
